@@ -1,0 +1,55 @@
+# Python environments and generated files
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript dependencies and build outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+**/coverage/
+.vite/
+**/.vite/
+.turbo/
+
+# Local configuration, credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.*
+*credentials*.json
+secrets.json
+
+# Runtime data, databases, models and caches
+.data/
+**/.data/
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+/models/
+.cache/
+**/.cache/
+
+# Logs and operating system/editor metadata
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
